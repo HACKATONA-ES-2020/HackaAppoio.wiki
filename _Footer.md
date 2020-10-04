@@ -1,6 +1,6 @@
 # APPOIO
 ## Time Rosa da Hackatona ES 2020! 
-![](https://github.com/HACKATONA-ES-2020/HackaAppoio/blob/main/team_apooio-removebg.png)
+![](https://github.com/HACKATONA-ES-2020/HackaAppoio/blob/main/team_apooio.png)
 * Arthur Henz
 * Eduardo Cardoso
 * João Leão
