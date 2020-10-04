@@ -1,0 +1,1 @@
+![](https://github.com/HACKATONA-ES-2020/HackaAppoio/blob/main/er_diagram.png)
